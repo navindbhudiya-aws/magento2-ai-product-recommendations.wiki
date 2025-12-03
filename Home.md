@@ -112,4 +112,4 @@ This module is licensed under the MIT License.
 
 ---
 
-**Current Version**: 1.0.0 | **Author**: Navin Bhudiya | **Last Updated**: 2025
+**Current Version**: 1.0.0 | **Author**: Navin D. Bhudiya | **Last Updated**: 2025

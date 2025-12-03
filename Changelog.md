@@ -210,7 +210,7 @@ For future updates, migration guides will be provided here.
 ## Credits
 
 ### v1.0.0 Contributors
-- **Navin Bhudiya** - Lead Developer
+- **Navin D. Bhudiya** - Lead Developer
 - **Community Testers** - Beta testing and feedback
 
 ### Technology Stack

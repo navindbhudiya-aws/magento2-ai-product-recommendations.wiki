@@ -122,4 +122,4 @@ If you encounter issues uploading:
 
 **Generated for**: v1.0.0 Release
 **Date**: 2025
-**Author**: Navin Bhudiya
+**Author**: Navin D. Bhudiya
